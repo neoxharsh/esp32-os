@@ -1,0 +1,9 @@
+.pio/
+.platformio/
+appdata/
+dist/
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/.cmake-tools.json
